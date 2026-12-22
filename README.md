@@ -5,7 +5,7 @@
 Atuo em duas frentes independentes:
 
 - **Coordenação de infraestrutura e TI.** Conduzo a infraestrutura e a operação de TI de ponta a ponta: da migração de ambientes legados para a nuvem à definição dos processos, controles e indicadores que mantêm o ambiente estável, seguro e auditável.
-- **MM Soluções em Tecnologia.** Minha empresa de serviços de TI, que conduzo em paralelo.
+- **[MM Soluções em Tecnologia](https://mmsolucoestech.com.br).** Minha empresa de serviços de TI, que conduzo em paralelo.
 
 Os projetos reunidos aqui são iniciativas próprias, sem relação com a coordenação que exerço.
 
