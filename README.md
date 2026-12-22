@@ -1,15 +1,15 @@
 <img src="assets/cabecalho.svg" width="100%" alt="Ivanildo Morais. Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.">
 
 <p align="center">
-  <img src="assets/tag-aws.svg" height="30" alt="AWS">
-  <img src="assets/tag-m365.svg" height="30" alt="Microsoft 365">
-  <img src="assets/tag-workspace.svg" height="30" alt="Google Workspace">
-  <img src="assets/tag-iso.svg" height="30" alt="ISO 27000">
-  <img src="assets/tag-cis.svg" height="30" alt="CIS Controls">
-  <img src="assets/tag-nist.svg" height="30" alt="NIST CSF">
-  <img src="assets/tag-itil.svg" height="30" alt="ITIL">
-  <img src="assets/tag-lgpd.svg" height="30" alt="LGPD">
-  <img src="assets/tag-devops.svg" height="30" alt="DevOps">
+  <img src="assets/tag-aws.svg" height="26" alt="AWS">
+  <img src="assets/tag-m365.svg" height="26" alt="Microsoft 365">
+  <img src="assets/tag-workspace.svg" height="26" alt="Google Workspace">
+  <img src="assets/tag-iso.svg" height="26" alt="ISO 27000">
+  <img src="assets/tag-cis.svg" height="26" alt="CIS Controls">
+  <img src="assets/tag-nist.svg" height="26" alt="NIST CSF">
+  <img src="assets/tag-itil.svg" height="26" alt="ITIL">
+  <img src="assets/tag-lgpd.svg" height="26" alt="LGPD">
+  <img src="assets/tag-devops.svg" height="26" alt="DevOps">
 </p>
 
 <img src="assets/divisor.svg" width="100%" alt="">
