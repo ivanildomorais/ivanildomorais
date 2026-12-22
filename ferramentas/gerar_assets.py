@@ -115,6 +115,7 @@ TITLES = {
     'areas': '<rect x="3" y="3" width="7.500" height="7.500" rx="1.500"/><rect x="13.500" y="3" width="7.500" height="7.500" rx="1.500"/><rect x="3" y="13.500" width="7.500" height="7.500" rx="1.500"/><rect class="r" x="13.500" y="13.500" width="7.500" height="7.500" rx="1.500"/>',
     'projetos': '<path d="M12 3l9 4.500-9 4.500-9-4.500L12 3z"/><path d="M3 12l9 4.500 9-4.500"/><path class="r" d="M3 16.500L12 21l9-4.500"/>',
     'metodo': '<path d="M4 6.500l1.800 1.800L9 5"/><path d="M12.500 6.500H20"/><path d="M4 12.500l1.800 1.800L9 11"/><path d="M12.500 12.500H20"/><path class="r" d="M4 18.500l1.800 1.800L9 17"/><path class="r" d="M12.500 18.500H20"/>',
+    'frameworks': '<path d="M12 3l7 3v5.500c0 4.200-2.900 7.600-7 9-4.100-1.400-7-4.800-7-9V6l7-3z"/><path class="r" d="M9 12l2.200 2.200L15 10.500"/>',
     'formacao': '<path d="M12 4l10 5-10 5L2 9l10-5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path class="r" d="M22 9v5"/>',
     'contato': '<rect x="3" y="5" width="18" height="14" rx="2"/><path class="r" d="M3.500 7l8.500 6 8.500-6"/>',
 }
@@ -126,6 +127,7 @@ for name, body in TITLES.items():
 
 # ---------------------------------------------------------------- etiquetas de tecnologia
 CHIPS = [('aws', 'AWS'), ('m365', 'Microsoft 365'), ('workspace', 'Google Workspace'), ('iso', 'ISO 27000'),
+         ('cis', 'CIS Controls'), ('nist', 'NIST CSF'),
          ('itil', 'ITIL'), ('lgpd', 'LGPD'), ('devops', 'DevOps')]
 for slug, label in CHIPS:
     w = int(len(label) * 8.1 + 44)
@@ -134,6 +136,27 @@ for slug, label in CHIPS:
 <rect x="0.75" y="0.75" width="{w-1.5}" height="32.5" rx="16.25" fill="{NAVY3}" stroke="#3a4d70" stroke-width="1.5"/>
 <circle cx="17" cy="17" r="3.5" fill="{BLUE_L}"/>
 <text x="29" y="22" font-family="{FONT}" font-size="14.5" font-weight="600" fill="#e6edf5">{label}</text>
+</svg>''')
+
+# ---------------------------------------------------------------- siglas dos frameworks e situacao
+for slug, sigla in [('iso', 'ISO 27000'), ('cis-controls', 'CIS Controls'), ('cis-benchmarks', 'CIS Benchmarks'),
+                    ('nist', 'NIST CSF'), ('soc2', 'SOC 2'), ('lgpd', 'LGPD')]:
+    w = int(len(sigla) * 13.2 + 44)
+    save(f'fw-{slug}.svg', f'''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 56" width="{w}" height="56" role="img" aria-label="{sigla}">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{NAVY3}"/><stop offset="1" stop-color="{NAVY}"/></linearGradient></defs>
+<rect x="1" y="1" width="{w-2}" height="54" rx="13" fill="url(#g)" stroke="{LINE2}" stroke-width="1.5"/>
+<rect x="18" y="16" width="4" height="24" rx="2" fill="{RED}"/>
+<text x="34" y="36" font-family="{FONT}" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.3">{sigla}</text>
+</svg>''')
+
+for slug, txt, cor in [('aplicado', 'Aplicado', '#4a7fd0'), ('consolidacao', 'Em consolidação', '#8fa3b8')]:
+    w = int(len(txt) * 7.6 + 40)
+    save(f'st-{slug}.svg', f'''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 26" width="{w}" height="26" role="img" aria-label="{txt}">
+<rect x="0.75" y="0.75" width="{w-1.5}" height="24.5" rx="12.25" fill="{NAVY3}" stroke="{cor}" stroke-width="1.5"/>
+<circle cx="14" cy="13" r="3.5" fill="{cor}"/>
+<text x="25" y="17.5" font-family="{FONT}" font-size="13" font-weight="600" fill="#e6edf5">{txt}</text>
 </svg>''')
 
 # ---------------------------------------------------------------- capas de projeto

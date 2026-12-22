@@ -5,6 +5,8 @@
   <img src="assets/tag-m365.svg" height="30" alt="Microsoft 365">
   <img src="assets/tag-workspace.svg" height="30" alt="Google Workspace">
   <img src="assets/tag-iso.svg" height="30" alt="ISO 27000">
+  <img src="assets/tag-cis.svg" height="30" alt="CIS Controls">
+  <img src="assets/tag-nist.svg" height="30" alt="NIST CSF">
   <img src="assets/tag-itil.svg" height="30" alt="ITIL">
   <img src="assets/tag-lgpd.svg" height="30" alt="LGPD">
   <img src="assets/tag-devops.svg" height="30" alt="DevOps">
@@ -56,6 +58,49 @@ Os projetos reunidos aqui são iniciativas próprias, sem relação com a coorde
       <img src="assets/ic-automacao.svg" width="48" alt=""><br>
       <b>Automação e entrega</b><br>
       Práticas de DevOps: versionamento, integração contínua e publicação automatizada.
+    </td>
+  </tr>
+</table>
+
+## <img src="assets/tt-frameworks.svg" height="22" alt=""> Frameworks de segurança e conformidade
+
+Estruturas de referência que orientam os controles que implanto. São práticas adotadas no dia a dia, não certificações.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/fw-iso.svg" height="40" alt="ISO 27000"><br>
+      <img src="assets/st-aplicado.svg" height="20" alt="Aplicado"><br>
+      Base da gestão de segurança da informação: políticas, gestão de riscos e controles.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/fw-cis-benchmarks.svg" height="40" alt="CIS Benchmarks"><br>
+      <img src="assets/st-aplicado.svg" height="20" alt="Aplicado"><br>
+      Referência de configuração segura para o endurecimento de sistemas operacionais, serviços e ambientes de nuvem.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/fw-cis-controls.svg" height="40" alt="CIS Controls"><br>
+      <img src="assets/st-consolidacao.svg" height="20" alt="Em consolidação"><br>
+      Controles priorizados de defesa: inventário de ativos, configuração segura, gestão de acessos e de vulnerabilidades.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/fw-nist.svg" height="40" alt="NIST CSF"><br>
+      <img src="assets/st-consolidacao.svg" height="20" alt="Em consolidação"><br>
+      Estrutura que organiza a segurança em identificar, proteger, detectar, responder e recuperar.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/fw-soc2.svg" height="40" alt="SOC 2"><br>
+      <img src="assets/st-consolidacao.svg" height="20" alt="Em consolidação"><br>
+      Critérios de confiança para serviços: segurança, disponibilidade e confidencialidade.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/fw-lgpd.svg" height="40" alt="LGPD"><br>
+      <img src="assets/st-aplicado.svg" height="20" alt="Aplicado"><br>
+      Adequação do tratamento de dados pessoais: inventário, controles e evidências.
     </td>
   </tr>
 </table>
