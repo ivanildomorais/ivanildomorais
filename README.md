@@ -40,7 +40,7 @@ Os projetos reunidos aqui são iniciativas próprias, sem relação com a coorde
     <td width="50%" valign="top">
       <img src="assets/ic-seguranca.svg" width="48" alt=""><br>
       <b>Segurança da informação</b><br>
-      Controles e práticas alinhados à família ISO 27000; SOC 2, NIST e CIS Controls em consolidação.
+      Controles e práticas alinhados à família ISO 27000 e aos CIS Controls; SOC 2 e NIST em consolidação.
     </td>
     <td width="50%" valign="top">
       <img src="assets/ic-governanca.svg" width="48" alt=""><br>
@@ -82,7 +82,7 @@ Estruturas de referência que orientam os controles que implanto. São práticas
   <tr>
     <td width="50%" valign="top">
       <img src="assets/fw-cis-controls.svg" height="40" alt="CIS Controls"><br>
-      <img src="assets/st-consolidacao.svg" height="20" alt="Em consolidação"><br>
+      <img src="assets/st-aplicado.svg" height="20" alt="Aplicado"><br>
       Controles priorizados de defesa: inventário de ativos, configuração segura, gestão de acessos e de vulnerabilidades.
     </td>
     <td width="50%" valign="top">
