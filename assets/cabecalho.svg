@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="t d">
   <title id="t">Ivanildo Morais</title>
   <desc id="d">Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.</desc>
   <defs>
@@ -10,59 +10,51 @@
       <stop offset="0" stop-color="#2f5fa8" stop-opacity="0.38"/>
       <stop offset="1" stop-color="#2f5fa8" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="recorte"><rect width="1200" height="400" rx="22"/></clipPath>
+    <clipPath id="recorte"><rect width="1000" height="360" rx="20"/></clipPath>
   </defs>
 
   <g clip-path="url(#recorte)">
-    <rect width="1200" height="400" fill="url(#fundo)"/>
-    <ellipse cx="960" cy="210" rx="330" ry="250" fill="url(#brilho)"/>
+    <rect width="1000" height="360" fill="url(#fundo)"/>
+    <ellipse cx="860" cy="190" rx="270" ry="220" fill="url(#brilho)"/>
 
     <!-- pilha isométrica: cinco camadas, de baixo para cima -->
     <g stroke-linejoin="round" stroke-width="1.5">
       <g>
-        <polygon points="820,290 960,356 960,368 820,302" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="960,356 1100,290 1100,302 960,368" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="820,290 960,224 1100,290 960,356" fill="#16223a" stroke="#2c3d5c"/>
+        <polygon points="750,262 860,314 860,324 750,272" fill="#0a101c" stroke="#24324c"/>
+        <polygon points="860,314 970,262 970,272 860,324" fill="#0d1524" stroke="#24324c"/>
+        <polygon points="750,262 860,210 970,262 860,314" fill="#16223a" stroke="#2c3d5c"/>
       </g>
       <g>
-        <polygon points="820,248 960,314 960,326 820,260" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="960,314 1100,248 1100,260 960,326" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="820,248 960,182 1100,248 960,314" fill="#18263f" stroke="#2c3d5c"/>
+        <polygon points="750,228 860,280 860,290 750,238" fill="#0a101c" stroke="#24324c"/>
+        <polygon points="860,280 970,228 970,238 860,290" fill="#0d1524" stroke="#24324c"/>
+        <polygon points="750,228 860,176 970,228 860,280" fill="#18263f" stroke="#2c3d5c"/>
       </g>
       <g>
-        <polygon points="820,206 960,272 960,284 820,218" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="960,272 1100,206 1100,218 960,284" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="820,206 960,140 1100,206 960,272" fill="#1a2a46" stroke="#2c3d5c"/>
+        <polygon points="750,194 860,246 860,256 750,204" fill="#0a101c" stroke="#24324c"/>
+        <polygon points="860,246 970,194 970,204 860,256" fill="#0d1524" stroke="#24324c"/>
+        <polygon points="750,194 860,142 970,194 860,246" fill="#1a2a46" stroke="#2c3d5c"/>
       </g>
       <g>
-        <polygon points="820,164 960,230 960,242 820,176" fill="#1d3d70" stroke="#3a6cb8"/>
-        <polygon points="960,230 1100,164 1100,176 960,242" fill="#24498a" stroke="#3a6cb8"/>
-        <polygon points="820,164 960,98 1100,164 960,230" fill="#2f5fa8" stroke="#5a8ad0"/>
+        <polygon points="750,160 860,212 860,222 750,170" fill="#1d3d70" stroke="#3a6cb8"/>
+        <polygon points="860,212 970,160 970,170 860,222" fill="#24498a" stroke="#3a6cb8"/>
+        <polygon points="750,160 860,108 970,160 860,212" fill="#2f5fa8" stroke="#5a8ad0"/>
       </g>
       <g>
-        <polygon points="820,122 960,188 960,200 820,134" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="960,188 1100,122 1100,134 960,200" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="820,122 960,56 1100,122 960,188" fill="#1c2c49" stroke="#3a4d70"/>
-        <polyline points="820,122 960,188 1100,122" fill="none" stroke="#e5202a" stroke-width="3" stroke-linecap="round"/>
+        <polygon points="750,126 860,178 860,188 750,136" fill="#0a101c" stroke="#24324c"/>
+        <polygon points="860,178 970,126 970,136 860,188" fill="#0d1524" stroke="#24324c"/>
+        <polygon points="750,126 860,74 970,126 860,178" fill="#1c2c49" stroke="#3a4d70"/>
+        <polyline points="750,126 860,178 970,126" fill="none" stroke="#e5202a" stroke-width="3" stroke-linecap="round"/>
       </g>
     </g>
 
-    <!-- texto -->
+    <!-- texto dimensionado para continuar legível na largura de celular -->
     <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
-      <rect x="72" y="92" width="52" height="5" rx="2.5" fill="#e5202a"/>
-      <text x="72" y="184" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Ivanildo Morais</text>
-      <text x="72" y="238" font-size="32" font-weight="500" fill="#c5d0dd">Coordenador de Infraestrutura e TI</text>
-
-      <g font-size="19" font-weight="600" fill="#c5d0dd">
-        <rect x="72" y="278" width="104" height="42" rx="21" fill="#16223a" stroke="#2c3d5c"/>
-        <text x="124" y="305" text-anchor="middle">Nuvem</text>
-        <rect x="190" y="278" width="272" height="42" rx="21" fill="#16223a" stroke="#2c3d5c"/>
-        <text x="326" y="305" text-anchor="middle">Segurança da Informação</text>
-        <rect x="476" y="278" width="150" height="42" rx="21" fill="#16223a" stroke="#2c3d5c"/>
-        <text x="551" y="305" text-anchor="middle">Governança</text>
-      </g>
+      <rect x="60" y="76" width="52" height="5" rx="2.5" fill="#e5202a"/>
+      <text x="60" y="168" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Ivanildo Morais</text>
+      <text x="60" y="222" font-size="36" font-weight="500" fill="#c5d0dd">Coordenador de Infraestrutura e TI</text>
+      <text x="60" y="282" font-size="26" font-weight="600" fill="#8fa3b8">Nuvem · Segurança da Informação · Governança</text>
     </g>
 
-    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="21.25" fill="none" stroke="#24324c" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="998.5" height="358.5" rx="19.25" fill="none" stroke="#24324c" stroke-width="1.5"/>
   </g>
 </svg>
