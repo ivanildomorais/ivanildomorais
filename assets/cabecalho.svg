@@ -1,60 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="t d">
-  <title id="t">Ivanildo Morais</title>
-  <desc id="d">Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.</desc>
-  <defs>
-    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#111b2e"/>
-    </linearGradient>
-    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#2f5fa8" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="#2f5fa8" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="recorte"><rect width="1000" height="360" rx="20"/></clipPath>
-  </defs>
-
-  <g clip-path="url(#recorte)">
-    <rect width="1000" height="360" fill="url(#fundo)"/>
-    <ellipse cx="860" cy="190" rx="270" ry="220" fill="url(#brilho)"/>
-
-    <!-- pilha isométrica: cinco camadas, de baixo para cima -->
-    <g stroke-linejoin="round" stroke-width="1.5">
-      <g>
-        <polygon points="750,262 860,314 860,324 750,272" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="860,314 970,262 970,272 860,324" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="750,262 860,210 970,262 860,314" fill="#16223a" stroke="#2c3d5c"/>
-      </g>
-      <g>
-        <polygon points="750,228 860,280 860,290 750,238" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="860,280 970,228 970,238 860,290" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="750,228 860,176 970,228 860,280" fill="#18263f" stroke="#2c3d5c"/>
-      </g>
-      <g>
-        <polygon points="750,194 860,246 860,256 750,204" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="860,246 970,194 970,204 860,256" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="750,194 860,142 970,194 860,246" fill="#1a2a46" stroke="#2c3d5c"/>
-      </g>
-      <g>
-        <polygon points="750,160 860,212 860,222 750,170" fill="#1d3d70" stroke="#3a6cb8"/>
-        <polygon points="860,212 970,160 970,170 860,222" fill="#24498a" stroke="#3a6cb8"/>
-        <polygon points="750,160 860,108 970,160 860,212" fill="#2f5fa8" stroke="#5a8ad0"/>
-      </g>
-      <g>
-        <polygon points="750,126 860,178 860,188 750,136" fill="#0a101c" stroke="#24324c"/>
-        <polygon points="860,178 970,126 970,136 860,188" fill="#0d1524" stroke="#24324c"/>
-        <polygon points="750,126 860,74 970,126 860,178" fill="#1c2c49" stroke="#3a4d70"/>
-        <polyline points="750,126 860,178 970,126" fill="none" stroke="#e5202a" stroke-width="3" stroke-linecap="round"/>
-      </g>
-    </g>
-
-    <!-- texto dimensionado para continuar legível na largura de celular -->
-    <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
-      <rect x="60" y="76" width="52" height="5" rx="2.5" fill="#e5202a"/>
-      <text x="60" y="168" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Ivanildo Morais</text>
-      <text x="60" y="222" font-size="36" font-weight="500" fill="#c5d0dd">Coordenador de Infraestrutura e TI</text>
-      <text x="60" y="282" font-size="26" font-weight="600" fill="#8fa3b8">Nuvem · Segurança da Informação · Governança</text>
-    </g>
-
-    <rect x="0.75" y="0.75" width="998.5" height="358.5" rx="19.25" fill="none" stroke="#24324c" stroke-width="1.5"/>
-  </g>
-</svg>
+<title id="t">Ivanildo Morais</title>
+<desc id="d">Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.</desc>
+<defs><linearGradient id="fda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111b2e"/></linearGradient><radialGradient id="bra" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2f5fa8" stop-opacity="0.38"/><stop offset="1" stop-color="#2f5fa8" stop-opacity="0"/></radialGradient><pattern id="pta" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.045"/></pattern><clipPath id="rca"><rect width="1000" height="360" rx="20"/></clipPath></defs>
+<style>
+  .pl{animation:flutua 7s ease-in-out infinite}
+  .p0{animation-delay:0s}.p1{animation-delay:.35s}.p2{animation-delay:.7s}.p3{animation-delay:1.05s}.p4{animation-delay:1.4s}
+  .fio{stroke-dasharray:260;animation:traco 2.2s ease-out both .4s}
+  .brilho{animation:pulsa 7s ease-in-out infinite}
+  .t1{animation:entra .9s ease-out both .1s}.t2{animation:entra .9s ease-out both .3s}.t3{animation:entra .9s ease-out both .5s}
+  .barra{transform-origin:60px 78px;animation:cresce .8s ease-out both}
+  @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  @keyframes traco{from{stroke-dashoffset:260}to{stroke-dashoffset:0}}
+  @keyframes pulsa{0%,100%{opacity:.75}50%{opacity:1}}
+  @keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes cresce{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#rca)">
+<rect width="1000" height="360" fill="url(#fda)"/>
+<rect width="1000" height="360" fill="url(#pta)"/>
+<ellipse class="brilho" cx="860" cy="190" rx="270" ry="220" fill="url(#bra)"/>
+<g stroke-linejoin="round" stroke-width="1.5">
+<g class="pl p0"><polygon points="750,262 860,314 860,324 750,272" fill="#0a101c" stroke="#24324c"/><polygon points="860,314 970,262 970,272 860,324" fill="#0d1524" stroke="#24324c"/><polygon points="750,262 860,210 970,262 860,314" fill="#16223a" stroke="#2c3d5c"/></g>
+<g class="pl p1"><polygon points="750,228 860,280 860,290 750,238" fill="#0a101c" stroke="#24324c"/><polygon points="860,280 970,228 970,238 860,290" fill="#0d1524" stroke="#24324c"/><polygon points="750,228 860,176 970,228 860,280" fill="#18263f" stroke="#2c3d5c"/></g>
+<g class="pl p2"><polygon points="750,194 860,246 860,256 750,204" fill="#0a101c" stroke="#24324c"/><polygon points="860,246 970,194 970,204 860,256" fill="#0d1524" stroke="#24324c"/><polygon points="750,194 860,142 970,194 860,246" fill="#1a2a46" stroke="#2c3d5c"/></g>
+<g class="pl p3"><polygon points="750,160 860,212 860,222 750,170" fill="#1d3d70" stroke="#3a6cb8"/><polygon points="860,212 970,160 970,170 860,222" fill="#24498a" stroke="#3a6cb8"/><polygon points="750,160 860,108 970,160 860,212" fill="#2f5fa8" stroke="#5a8ad0"/></g>
+<g class="pl p4"><polygon points="750,126 860,178 860,188 750,136" fill="#0a101c" stroke="#24324c"/><polygon points="860,178 970,126 970,136 860,188" fill="#0d1524" stroke="#24324c"/><polygon points="750,126 860,74 970,126 860,178" fill="#1c2c49" stroke="#3a4d70"/><polyline class="fio" points="750,126 860,178 970,126" fill="none" stroke="#e5202a" stroke-width="3" stroke-linecap="round"/></g>
+</g>
+<g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
+<rect class="barra" x="60" y="76" width="52" height="5" rx="2.5" fill="#e5202a"/>
+<text class="t1" x="60" y="168" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Ivanildo Morais</text>
+<text class="t2" x="60" y="222" font-size="36" font-weight="500" fill="#c5d0dd">Coordenador de Infraestrutura e TI</text>
+<text class="t3" x="60" y="282" font-size="26" font-weight="600" fill="#8fa3b8">Nuvem · Segurança da Informação · Governança</text>
+</g>
+<rect x="0.75" y="0.75" width="998.5" height="358.5" rx="19.25" fill="none" stroke="#24324c" stroke-width="1.5"/>
+</g></svg>

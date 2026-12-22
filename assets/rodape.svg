@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="1000" height="110" role="img" aria-label="Ivanildo Morais, São Paulo">
+<defs><linearGradient id="fdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111b2e"/></linearGradient><radialGradient id="brr" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2f5fa8" stop-opacity="0.38"/><stop offset="1" stop-color="#2f5fa8" stop-opacity="0"/></radialGradient><pattern id="ptr" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.045"/></pattern><clipPath id="rcr"><rect width="1000" height="110" rx="18"/></clipPath></defs>
+<g clip-path="url(#rcr)">
+<rect width="1000" height="110" fill="url(#fdr)"/><rect width="1000" height="110" fill="url(#ptr)"/>
+<ellipse cx="900" cy="55" rx="200" ry="110" fill="url(#brr)"/>
+<g stroke-linejoin="round" stroke-width="1.2"><g><polygon points="864,74 908,94 908,98 864,78" fill="#0a101c" stroke="#24324c"/><polygon points="908,94 952,74 952,78 908,98" fill="#0d1524" stroke="#24324c"/><polygon points="864,74 908,54 952,74 908,94" fill="#16223a" stroke="#2c3d5c"/></g>
+<g><polygon points="864,62 908,82 908,86 864,66" fill="#0a101c" stroke="#24324c"/><polygon points="908,82 952,62 952,66 908,86" fill="#0d1524" stroke="#24324c"/><polygon points="864,62 908,42 952,62 908,82" fill="#18263f" stroke="#2c3d5c"/></g>
+<g><polygon points="864,50 908,70 908,74 864,54" fill="#0a101c" stroke="#24324c"/><polygon points="908,70 952,50 952,54 908,74" fill="#0d1524" stroke="#24324c"/><polygon points="864,50 908,30 952,50 908,70" fill="#1a2a46" stroke="#2c3d5c"/></g>
+<g><polygon points="864,38 908,58 908,62 864,42" fill="#1d3d70" stroke="#3a6cb8"/><polygon points="908,58 952,38 952,42 908,62" fill="#24498a" stroke="#3a6cb8"/><polygon points="864,38 908,18 952,38 908,58" fill="#2f5fa8" stroke="#5a8ad0"/></g>
+<g><polygon points="864,26 908,46 908,50 864,30" fill="#0a101c" stroke="#24324c"/><polygon points="908,46 952,26 952,30 908,50" fill="#0d1524" stroke="#24324c"/><polygon points="864,26 908,6 952,26 908,46" fill="#1c2c49" stroke="#3a4d70"/><polyline class="fio" points="864,26 908,46 952,26" fill="none" stroke="#e5202a" stroke-width="3" stroke-linecap="round"/></g>
+</g>
+<g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
+<rect x="44" y="34" width="36" height="4" rx="2" fill="#e5202a"/>
+<text x="44" y="76" font-size="30" font-weight="700" fill="#ffffff">Ivanildo Morais <tspan fill="#8fa3b8" font-weight="500">· São Paulo</tspan></text>
+</g>
+<rect x="0.75" y="0.75" width="998.5" height="108.5" rx="17.25" fill="none" stroke="#24324c" stroke-width="1.5"/>
+</g></svg>

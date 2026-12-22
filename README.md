@@ -1,13 +1,13 @@
 <img src="assets/cabecalho.svg" width="100%" alt="Ivanildo Morais. Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.">
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-2f5fa8?style=flat-square" alt="AWS">
-  <img src="https://img.shields.io/badge/Microsoft_365-2f5fa8?style=flat-square" alt="Microsoft 365">
-  <img src="https://img.shields.io/badge/Google_Workspace-2f5fa8?style=flat-square" alt="Google Workspace">
-  <img src="https://img.shields.io/badge/ISO_27000-2f5fa8?style=flat-square" alt="ISO 27000">
-  <img src="https://img.shields.io/badge/ITIL-2f5fa8?style=flat-square" alt="ITIL">
-  <img src="https://img.shields.io/badge/LGPD-2f5fa8?style=flat-square" alt="LGPD">
-  <img src="https://img.shields.io/badge/DevOps-2f5fa8?style=flat-square" alt="DevOps">
+<p align="center">
+  <img src="assets/tag-aws.svg" height="30" alt="AWS">
+  <img src="assets/tag-m365.svg" height="30" alt="Microsoft 365">
+  <img src="assets/tag-workspace.svg" height="30" alt="Google Workspace">
+  <img src="assets/tag-iso.svg" height="30" alt="ISO 27000">
+  <img src="assets/tag-itil.svg" height="30" alt="ITIL">
+  <img src="assets/tag-lgpd.svg" height="30" alt="LGPD">
+  <img src="assets/tag-devops.svg" height="30" alt="DevOps">
 </p>
 
 <img src="assets/divisor.svg" width="100%" alt="">
@@ -19,44 +19,108 @@ Atuo em duas frentes independentes:
 
 Os projetos reunidos aqui são iniciativas próprias, sem relação com a coordenação que exerço.
 
-## Áreas de atuação
+## <img src="assets/tt-areas.svg" height="22" alt=""> Áreas de atuação
 
-| Frente | O que conduzo |
-|---|---|
-| **Infraestrutura e nuvem** | Migração de ambientes locais e de colocation para a nuvem (AWS), balanceamento de carga e infraestrutura de borda |
-| **Colaboração e trabalho híbrido** | Implantação e administração de plataformas de colaboração em nuvem (Microsoft 365 e Google Workspace) |
-| **Segurança da informação** | Controles e práticas alinhados à família ISO 27000; SOC 2, NIST e CIS Controls em consolidação |
-| **Governança e serviços** | Processos de gestão de serviços com base em ITIL: incidentes, mudanças, ativos e continuidade |
-| **Privacidade** | Adequação à LGPD: inventário, controles e evidências |
-| **Automação e entrega** | Práticas de DevOps: versionamento, integração contínua e publicação automatizada |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ic-nuvem.svg" width="48" alt=""><br>
+      <b>Infraestrutura e nuvem</b><br>
+      Migração de ambientes locais e de colocation para a nuvem (AWS), balanceamento de carga e infraestrutura de borda.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/ic-colaboracao.svg" width="48" alt=""><br>
+      <b>Colaboração e trabalho híbrido</b><br>
+      Implantação e administração de plataformas de colaboração em nuvem (Microsoft 365 e Google Workspace).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ic-seguranca.svg" width="48" alt=""><br>
+      <b>Segurança da informação</b><br>
+      Controles e práticas alinhados à família ISO 27000; SOC 2, NIST e CIS Controls em consolidação.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/ic-governanca.svg" width="48" alt=""><br>
+      <b>Governança e serviços</b><br>
+      Processos de gestão de serviços com base em ITIL: incidentes, mudanças, ativos e continuidade.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ic-privacidade.svg" width="48" alt=""><br>
+      <b>Privacidade</b><br>
+      Adequação à LGPD: inventário, controles e evidências.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/ic-automacao.svg" width="48" alt=""><br>
+      <b>Automação e entrega</b><br>
+      Práticas de DevOps: versionamento, integração contínua e publicação automatizada.
+    </td>
+  </tr>
+</table>
 
-## Projetos em destaque
+## <img src="assets/tt-projetos.svg" height="22" alt=""> Projetos em destaque
 
-### Evolua · aplicativo Android de treino, alimentação e saúde
+<img src="assets/capa-evolua.svg" width="100%" alt="Evolua">
+
+**Evolua · aplicativo Android de treino, alimentação e saúde**
+
 Aplicativo nativo com planos de treino versionados, diário de alimentação e acompanhamento de indicadores de saúde com base em diretrizes médicas.
 
 - **Tecnologias:** Kotlin, Jetpack Compose, PHP 8, SQLite
-- **Decisões de arquitetura:** licenciamento por código assinado com chave protegida no cofre do aparelho, sem servidor de chaves; regras de negócio isoladas da interface e cobertas por testes automáticos; publicação do site por versionamento, com atualização automática
+- **Decisões de arquitetura:** licenciamento por código assinado, com chave protegida no cofre do aparelho e sem servidor de chaves; regras de negócio isoladas da interface e cobertas por testes automáticos; publicação do site por versionamento, com atualização automática
 - **Estado:** em teste fechado · código privado
 
-### Grana · assistente financeiro por WhatsApp com painel web
+<img src="assets/capa-grana.svg" width="100%" alt="Grana">
+
+**Grana · assistente financeiro por WhatsApp com painel web**
+
 Registro de despesas por texto, áudio ou foto de cupom, com agentes de IA que analisam os lançamentos e um painel com indicadores.
 
 - **Tecnologias:** Python, FastAPI, SQLAlchemy, Docker, modelos de linguagem (Gemini, Claude, OpenAI)
 - **Decisões de arquitetura:** provedor de IA intercambiável por configuração; acesso restrito por lista de números autorizados; segredos fora do código; testes automáticos
 - **Estado:** em uso pessoal · código privado
 
-## Como administro projetos
+## <img src="assets/tt-metodo.svg" height="22" alt=""> Como administro projetos
 
-- **Segurança antes de visibilidade:** segredos fora do repositório, dependências monitoradas, branch principal protegido.
-- **Documentação como parte da entrega:** cada projeto explica o que é, como executar e onde alterar.
-- **Mudança rastreável:** histórico de versões claro, versões numeradas e notas de cada entrega.
-- **Decisão registrada:** as escolhas de arquitetura ficam escritas, com o motivo.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/n-01.svg" width="44" alt="1"><br>
+      <b>Segurança antes de visibilidade</b><br>
+      Segredos fora do repositório, dependências monitoradas, branch principal protegido.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/n-02.svg" width="44" alt="2"><br>
+      <b>Documentação como parte da entrega</b><br>
+      Cada projeto explica o que é, como executar e onde alterar.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/n-03.svg" width="44" alt="3"><br>
+      <b>Mudança rastreável</b><br>
+      Histórico de versões claro, versões numeradas e notas de cada entrega.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/n-04.svg" width="44" alt="4"><br>
+      <b>Decisão registrada</b><br>
+      As escolhas de arquitetura ficam escritas, com o motivo.
+    </td>
+  </tr>
+</table>
 
-## Formação
+## <img src="assets/tt-formacao.svg" height="22" alt=""> Formação
 
 Bacharelado em Sistemas de Informação · Senac (em conclusão)
 
-## Contato
+## <img src="assets/tt-contato.svg" height="22" alt=""> Contato
 
-[LinkedIn](https://www.linkedin.com/in/ivanildo-morais)
+<p>
+  <a href="https://www.linkedin.com/in/ivanildo-morais"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://mmsolucoestech.com.br"><img src="assets/btn-site.svg" height="42" alt="MM Soluções em Tecnologia"></a>
+</p>
+
+<img src="assets/rodape.svg" width="100%" alt="Ivanildo Morais, São Paulo">
