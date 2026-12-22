@@ -1,12 +1,12 @@
 <img src="assets/cabecalho.svg" width="100%" alt="Ivanildo Morais. Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.">
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-0b1220?style=flat-square" alt="AWS">
-  <img src="https://img.shields.io/badge/Microsoft_365-0b1220?style=flat-square" alt="Microsoft 365">
-  <img src="https://img.shields.io/badge/Google_Workspace-0b1220?style=flat-square" alt="Google Workspace">
-  <img src="https://img.shields.io/badge/ISO_27000-16223a?style=flat-square" alt="ISO 27000">
-  <img src="https://img.shields.io/badge/ITIL-16223a?style=flat-square" alt="ITIL">
-  <img src="https://img.shields.io/badge/LGPD-16223a?style=flat-square" alt="LGPD">
+  <img src="https://img.shields.io/badge/AWS-2f5fa8?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Microsoft_365-2f5fa8?style=flat-square" alt="Microsoft 365">
+  <img src="https://img.shields.io/badge/Google_Workspace-2f5fa8?style=flat-square" alt="Google Workspace">
+  <img src="https://img.shields.io/badge/ISO_27000-2f5fa8?style=flat-square" alt="ISO 27000">
+  <img src="https://img.shields.io/badge/ITIL-2f5fa8?style=flat-square" alt="ITIL">
+  <img src="https://img.shields.io/badge/LGPD-2f5fa8?style=flat-square" alt="LGPD">
   <img src="https://img.shields.io/badge/DevOps-2f5fa8?style=flat-square" alt="DevOps">
 </p>
 
