@@ -82,6 +82,35 @@ save('cabecalho.svg', f'''
 <rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="19.25" fill="none" stroke="{LINE}" stroke-width="1.5"/>
 </g></svg>''')
 
+# ---------------------------------------------------------------- cabecalho para celular
+# Desenho proprio para telas estreitas: texto empilhado e maior, especialidades em lista, placas menores.
+# O README troca para este arquivo com <picture> quando a tela tem ate 600 px.
+W, H = 620, 392
+css_cel = css.replace('transform-origin:60px 78px', 'transform-origin:44px 58px')
+lista = ''.join(
+    f'<circle cx="50" cy="{y-8}" r="4" fill="{BLUE_L}"/>'
+    f'<text x="66" y="{y}" font-size="25" font-weight="600" fill="{STEEL}">{t}</text>'
+    for y, t in [(252, 'Nuvem'), (290, 'Segurança da Informação'), (328, 'Governança')])
+save('cabecalho-celular.svg', f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
+<title id="t">Ivanildo Morais</title>
+<desc id="d">Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.</desc>
+{defs(W, H, 22, 'm', glow=True)}{css_cel}
+<g clip-path="url(#rcm)">
+<rect width="{W}" height="{H}" fill="url(#fdm)"/>
+<rect width="{W}" height="{H}" fill="url(#ptm)"/>
+<ellipse class="brilho" cx="500" cy="280" rx="200" ry="170" fill="url(#brm)"/>
+<g stroke-linejoin="round" stroke-width="1.4">
+{plates(500, 76, 36, 8, [322, 300, 278, 256, 234], animate=True)}</g>
+<g font-family="{FONT}">
+<rect class="barra" x="44" y="56" width="48" height="5" rx="2.5" fill="{RED}"/>
+<text class="t1" x="44" y="126" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-1">Ivanildo Morais</text>
+<text class="t2" x="44" y="170" font-size="28" font-weight="500" fill="{ON_DARK}">Coordenador de Infraestrutura e TI</text>
+<g class="t3">{lista}</g>
+</g>
+<rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="21.25" fill="none" stroke="{LINE}" stroke-width="1.5"/>
+</g></svg>""")
+
 # ---------------------------------------------------------------- icones (ladrilho)
 ICONS = {
     'nuvem': '<path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.1 9.6 4.2 4.2 0 0 0 7 18z"/><path class="r" d="M12 15.5v-4M10.3 13l1.7-1.7 1.7 1.7"/>',
@@ -191,6 +220,29 @@ barras += f'<path d="M750 158h200" stroke="{LINE2}" stroke-width="2" stroke-line
 capa('evolua', 'Evolua', 'Treino, alimentação e saúde', pulso)
 capa('grana', 'Grana', 'Finanças por WhatsApp', barras)
 
+
+def capa_celular(slug, nome, linha, motivo):
+    W, H = 620, 210
+    u = slug + 'm'
+    save(f'capa-{slug}-celular.svg', f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{nome}">
+{defs(W, H, 20, u, glow=True)}
+<g clip-path="url(#rc{u})">
+<rect width="{W}" height="{H}" fill="url(#fd{u})"/><rect width="{W}" height="{H}" fill="url(#pt{u})"/>
+<ellipse cx="510" cy="90" rx="170" ry="120" fill="url(#br{u})"/>
+<g transform="translate(2 22) scale(0.62)">{motivo}</g>
+<g font-family="{FONT}">
+<rect x="40" y="42" width="44" height="5" rx="2.5" fill="{RED}"/>
+<text x="40" y="118" font-size="62" font-weight="800" fill="#ffffff" letter-spacing="-1">{nome}</text>
+<text x="40" y="168" font-size="28" font-weight="500" fill="{ON_DARK}">{linha}</text>
+</g>
+<rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="19.25" fill="none" stroke="{LINE}" stroke-width="1.5"/>
+</g></svg>""")
+
+
+capa_celular('evolua', 'Evolua', 'Treino, alimentação e saúde', pulso)
+capa_celular('grana', 'Grana', 'Finanças por WhatsApp', barras)
+
 # ---------------------------------------------------------------- botoes de contato
 def botao(slug, label, fill, stroke):
     w = int(len(label) * 10.6 + 64)
@@ -224,6 +276,21 @@ save('rodape.svg', f'''
 </g>
 <rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="17.25" fill="none" stroke="{LINE}" stroke-width="1.5"/>
 </g></svg>''')
+
+W, H = 620, 130
+save('rodape-celular.svg', f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Ivanildo Morais, São Paulo">
+{defs(W, H, 20, 'rm', glow=True)}
+<g clip-path="url(#rcrm)">
+<rect width="{W}" height="{H}" fill="url(#fdrm)"/><rect width="{W}" height="{H}" fill="url(#ptrm)"/>
+<ellipse cx="552" cy="65" rx="150" ry="110" fill="url(#brrm)"/>
+<g stroke-linejoin="round" stroke-width="1.2">{plates(556, 36, 16, 4, [88, 77, 66, 55, 44])}</g>
+<g font-family="{FONT}">
+<rect x="40" y="40" width="40" height="4" rx="2" fill="{RED}"/>
+<text x="40" y="88" font-size="32" font-weight="700" fill="#ffffff">Ivanildo Morais <tspan fill="{STEEL}" font-weight="500">· São Paulo</tspan></text>
+</g>
+<rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="19.25" fill="none" stroke="{LINE}" stroke-width="1.5"/>
+</g></svg>""")
 
 import xml.dom.minidom
 n = 0

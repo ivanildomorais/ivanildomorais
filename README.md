@@ -1,4 +1,7 @@
-<img src="assets/cabecalho.svg" width="100%" alt="Ivanildo Morais. Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cabecalho-celular.svg">
+  <img src="assets/cabecalho.svg" width="100%" alt="Ivanildo Morais. Coordenador de Infraestrutura e TI. Nuvem, Segurança da Informação e Governança.">
+</picture>
 
 <p align="center">
   <img src="assets/tag-aws.svg" height="26" alt="AWS">
@@ -107,7 +110,10 @@ Estruturas de referência que orientam os controles que implanto. São práticas
 
 ## <img src="assets/tt-projetos.svg" height="22" alt=""> Projetos em destaque
 
-<img src="assets/capa-evolua.svg" width="100%" alt="Evolua">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/capa-evolua-celular.svg">
+  <img src="assets/capa-evolua.svg" width="100%" alt="Evolua">
+</picture>
 
 **Evolua · aplicativo Android de treino, alimentação e saúde**
 
@@ -117,7 +123,10 @@ Aplicativo nativo com planos de treino versionados, diário de alimentação e a
 - **Decisões de arquitetura:** licenciamento por código assinado, com chave protegida no cofre do aparelho e sem servidor de chaves; regras de negócio isoladas da interface e cobertas por testes automáticos; publicação do site por versionamento, com atualização automática
 - **Estado:** em teste fechado · código privado
 
-<img src="assets/capa-grana.svg" width="100%" alt="Grana">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/capa-grana-celular.svg">
+  <img src="assets/capa-grana.svg" width="100%" alt="Grana">
+</picture>
 
 **Grana · assistente financeiro por WhatsApp com painel web**
 
@@ -168,4 +177,7 @@ Bacharelado em Sistemas de Informação · Senac (em conclusão)
   <a href="https://mmsolucoestech.com.br"><img src="assets/btn-site.svg" height="42" alt="MM Soluções em Tecnologia"></a>
 </p>
 
-<img src="assets/rodape.svg" width="100%" alt="Ivanildo Morais, São Paulo">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/rodape-celular.svg">
+  <img src="assets/rodape.svg" width="100%" alt="Ivanildo Morais, São Paulo">
+</picture>
