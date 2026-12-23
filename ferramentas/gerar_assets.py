@@ -142,12 +142,17 @@ for slug, label in CHIPS:
 for slug, sigla in [('iso', 'ISO 27000'), ('cis-controls', 'CIS Controls'), ('cis-benchmarks', 'CIS Benchmarks'),
                     ('nist', 'NIST CSF'), ('soc2', 'SOC 2'), ('lgpd', 'LGPD')]:
     w = int(len(sigla) * 13.2 + 44)
+    # No celular a coluna comporta ate 152 px com a etiqueta a 40 px de altura (208 px no desenho).
+    ajuste = ''
+    if w > 208:
+        w = 208
+        ajuste = ' textLength="160" lengthAdjust="spacingAndGlyphs"'
     save(f'fw-{slug}.svg', f'''
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 56" width="{w}" height="56" role="img" aria-label="{sigla}">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{NAVY3}"/><stop offset="1" stop-color="{NAVY}"/></linearGradient></defs>
 <rect x="1" y="1" width="{w-2}" height="54" rx="13" fill="url(#g)" stroke="{LINE2}" stroke-width="1.5"/>
 <rect x="18" y="16" width="4" height="24" rx="2" fill="{RED}"/>
-<text x="34" y="36" font-family="{FONT}" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.3">{sigla}</text>
+<text x="34" y="36" font-family="{FONT}" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.3"{ajuste}>{sigla}</text>
 </svg>''')
 
 for slug, txt, cor in [('aplicado', 'Aplicado', '#4a7fd0'), ('consolidacao', 'Em consolidação', '#8fa3b8')]:

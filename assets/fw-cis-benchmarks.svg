@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 56" width="228" height="56" role="img" aria-label="CIS Benchmarks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 56" width="208" height="56" role="img" aria-label="CIS Benchmarks">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16223a"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>
-<rect x="1" y="1" width="226" height="54" rx="13" fill="url(#g)" stroke="#2c3d5c" stroke-width="1.5"/>
+<rect x="1" y="1" width="206" height="54" rx="13" fill="url(#g)" stroke="#2c3d5c" stroke-width="1.5"/>
 <rect x="18" y="16" width="4" height="24" rx="2" fill="#e5202a"/>
-<text x="34" y="36" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.3">CIS Benchmarks</text>
+<text x="34" y="36" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.3" textLength="160" lengthAdjust="spacingAndGlyphs">CIS Benchmarks</text>
 </svg>
