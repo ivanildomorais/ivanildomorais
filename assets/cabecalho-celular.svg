@@ -9,7 +9,7 @@
   .brilho{animation:pulsa 7s ease-in-out infinite}
   .t1{animation:entra .9s ease-out both .1s}.t2{animation:entra .9s ease-out both .3s}.t3{animation:entra .9s ease-out both .5s}
   .barra{transform-origin:44px 58px;animation:cresce .8s ease-out both}
-  @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
   @keyframes traco{from{stroke-dashoffset:260}to{stroke-dashoffset:0}}
   @keyframes pulsa{0%,100%{opacity:.75}50%{opacity:1}}
   @keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}

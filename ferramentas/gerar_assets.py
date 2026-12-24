@@ -86,7 +86,10 @@ save('cabecalho.svg', f'''
 # Desenho proprio para telas estreitas: texto empilhado e maior, especialidades em lista, placas menores.
 # O README troca para este arquivo com <picture> quando a tela tem ate 600 px.
 W, H = 620, 392
-css_cel = css.replace('transform-origin:60px 78px', 'transform-origin:44px 58px')
+# No celular a imagem aparece com metade do tamanho, entao a flutuacao precisa de mais curso para ser percebida.
+css_cel = (css.replace('transform-origin:60px 78px', 'transform-origin:44px 58px')
+              .replace('translateY(-5px)', 'translateY(-12px)'))
+assert 'translateY(-12px)' in css_cel
 lista = ''.join(
     f'<circle cx="50" cy="{y-8}" r="4" fill="{BLUE_L}"/>'
     f'<text x="66" y="{y}" font-size="25" font-weight="600" fill="{STEEL}">{t}</text>'
